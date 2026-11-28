@@ -60,7 +60,7 @@ runtime = createCinematicStoryRuntime({ scenes, render: draw, decodeAsset,
 });
 globalThis.qartonCinematicRuntime = runtime;
 globalThis.qartonCinematicRenderer = renderer;
-await runtime.loadScene("home");
+await runtime.loadScene(scenes[0].id);
 $("commit").textContent = `Commit: ${globalThis.__QARTON_COMMIT__ ?? new URLSearchParams(location.search).get("commit") ?? "preview"}`;
 
 $("choice").addEventListener("click", event => {
