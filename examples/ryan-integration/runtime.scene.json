@@ -1,0 +1,381 @@
+{
+  "version": "CinematicSceneV1",
+  "id": "ryan-calibration",
+  "chapterId": "rig-calibration",
+  "title": "ريان في المحرّك السينمائي",
+  "language": "tn",
+  "assets": [
+    {
+      "id": "ryan-face",
+      "src": "ryan-runtime-atlas.webp"
+    },
+    {
+      "id": "room",
+      "src": "bg-room.webp"
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "background",
+      "assetId": "room",
+      "role": "background",
+      "z": 0,
+      "depth": 0
+    }
+  ],
+  "characters": [
+    {
+      "id": "ryan",
+      "name": "ريان",
+      "x": 0.5,
+      "y": 0.89,
+      "scale": 0.9,
+      "z": 0,
+      "facing": "right",
+      "pose": "front",
+      "layers": [
+        {
+          "role": "body",
+          "variant": "neutral",
+          "view": "front",
+          "assetId": "ryan-face",
+          "z": 0,
+          "layout": {
+            "x": 0.5,
+            "y": 0.5738289205702648,
+            "width": 1.0,
+            "height": 0.8523421588594705,
+            "pivotX": 0.5,
+            "pivotY": 0.5
+          },
+          "sourceRect": {
+            "x": 2,
+            "y": 2,
+            "width": 345,
+            "height": 837
+          }
+        },
+        {
+          "role": "head",
+          "variant": "neutral",
+          "view": "front",
+          "assetId": "ryan-face",
+          "z": 1,
+          "layout": {
+            "x": 0.5362318840579711,
+            "y": 0.26272912423625255,
+            "width": 0.7333333333333333,
+            "height": 0.28411405295315684,
+            "pivotX": 0.5177865612648221,
+            "pivotY": 0.9247311827956989
+          },
+          "sourceRect": {
+            "x": 351,
+            "y": 2,
+            "width": 253,
+            "height": 279
+          }
+        },
+        {
+          "role": "mouth",
+          "variant": "closed",
+          "view": "front",
+          "assetId": "ryan-face",
+          "z": 2,
+          "layout": {
+            "x": 0.5333333333333333,
+            "y": 0.21181262729124237,
+            "width": 0.14492753623188406,
+            "height": 0.02240325865580448,
+            "pivotX": 0.5,
+            "pivotY": 0.5
+          },
+          "sourceRect": {
+            "x": 351,
+            "y": 285,
+            "width": 50,
+            "height": 22
+          }
+        },
+        {
+          "role": "mouth",
+          "variant": "open",
+          "view": "front",
+          "assetId": "ryan-face",
+          "z": 3,
+          "layout": {
+            "x": 0.5333333333333333,
+            "y": 0.21181262729124237,
+            "width": 0.14492753623188406,
+            "height": 0.02240325865580448,
+            "pivotX": 0.5,
+            "pivotY": 0.5
+          },
+          "sourceRect": {
+            "x": 351,
+            "y": 311,
+            "width": 50,
+            "height": 22
+          }
+        },
+        {
+          "role": "mouth",
+          "variant": "round",
+          "view": "front",
+          "assetId": "ryan-face",
+          "z": 4,
+          "layout": {
+            "x": 0.5333333333333333,
+            "y": 0.21181262729124237,
+            "width": 0.14492753623188406,
+            "height": 0.02240325865580448,
+            "pivotX": 0.5,
+            "pivotY": 0.5
+          },
+          "sourceRect": {
+            "x": 351,
+            "y": 337,
+            "width": 50,
+            "height": 22
+          }
+        },
+        {
+          "role": "mouth",
+          "variant": "wide",
+          "view": "front",
+          "assetId": "ryan-face",
+          "z": 5,
+          "layout": {
+            "x": 0.5333333333333333,
+            "y": 0.21181262729124237,
+            "width": 0.14492753623188406,
+            "height": 0.02240325865580448,
+            "pivotX": 0.5,
+            "pivotY": 0.5
+          },
+          "sourceRect": {
+            "x": 351,
+            "y": 363,
+            "width": 50,
+            "height": 22
+          }
+        },
+        {
+          "role": "mouth",
+          "variant": "teeth",
+          "view": "front",
+          "assetId": "ryan-face",
+          "z": 6,
+          "layout": {
+            "x": 0.5333333333333333,
+            "y": 0.21181262729124237,
+            "width": 0.14492753623188406,
+            "height": 0.02240325865580448,
+            "pivotX": 0.5,
+            "pivotY": 0.5
+          },
+          "sourceRect": {
+            "x": 351,
+            "y": 389,
+            "width": 50,
+            "height": 22
+          }
+        },
+        {
+          "role": "eye_left",
+          "variant": "neutral",
+          "view": "front",
+          "assetId": "ryan-face",
+          "z": 7,
+          "layout": {
+            "x": 0.4217391304347826,
+            "y": 0.15427698574338086,
+            "width": 0.15942028985507245,
+            "height": 0.029531568228105907,
+            "pivotX": 0.5,
+            "pivotY": 0.5
+          },
+          "sourceRect": {
+            "x": 351,
+            "y": 415,
+            "width": 55,
+            "height": 29
+          }
+        },
+        {
+          "role": "eye_left",
+          "variant": "closed",
+          "view": "front",
+          "assetId": "ryan-face",
+          "z": 8,
+          "layout": {
+            "x": 0.4217391304347826,
+            "y": 0.15427698574338086,
+            "width": 0.15942028985507245,
+            "height": 0.029531568228105907,
+            "pivotX": 0.5,
+            "pivotY": 0.5
+          },
+          "sourceRect": {
+            "x": 351,
+            "y": 448,
+            "width": 55,
+            "height": 29
+          }
+        },
+        {
+          "role": "eye_right",
+          "variant": "neutral",
+          "view": "front",
+          "assetId": "ryan-face",
+          "z": 9,
+          "layout": {
+            "x": 0.6246376811594203,
+            "y": 0.15376782077393075,
+            "width": 0.1536231884057971,
+            "height": 0.03054989816700611,
+            "pivotX": 0.5,
+            "pivotY": 0.5
+          },
+          "sourceRect": {
+            "x": 351,
+            "y": 481,
+            "width": 53,
+            "height": 30
+          }
+        },
+        {
+          "role": "eye_right",
+          "variant": "closed",
+          "view": "front",
+          "assetId": "ryan-face",
+          "z": 10,
+          "layout": {
+            "x": 0.6246376811594203,
+            "y": 0.15376782077393075,
+            "width": 0.1536231884057971,
+            "height": 0.03054989816700611,
+            "pivotX": 0.5,
+            "pivotY": 0.5
+          },
+          "sourceRect": {
+            "x": 351,
+            "y": 515,
+            "width": 53,
+            "height": 30
+          }
+        },
+        {
+          "role": "brow_left",
+          "variant": "neutral",
+          "view": "front",
+          "assetId": "ryan-face",
+          "z": 11,
+          "layout": {
+            "x": 0.4246376811594203,
+            "y": 0.134928716904277,
+            "width": 0.1536231884057971,
+            "height": 0.017311608961303463,
+            "pivotX": 0.5,
+            "pivotY": 0.5
+          },
+          "sourceRect": {
+            "x": 351,
+            "y": 549,
+            "width": 53,
+            "height": 17
+          }
+        },
+        {
+          "role": "brow_right",
+          "variant": "neutral",
+          "view": "front",
+          "assetId": "ryan-face",
+          "z": 12,
+          "layout": {
+            "x": 0.6260869565217392,
+            "y": 0.13441955193482688,
+            "width": 0.15072463768115943,
+            "height": 0.018329938900203666,
+            "pivotX": 0.5,
+            "pivotY": 0.5
+          },
+          "sourceRect": {
+            "x": 351,
+            "y": 570,
+            "width": 52,
+            "height": 18
+          }
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "line-1",
+      "speakerId": "ryan",
+      "text": "ماما، وين نمشيو اليوم؟ شوف، البحر يضوي. توّا نرجعوا مع بعضنا!",
+      "expression": "neutral",
+      "speed": 1,
+      "motions": {
+        "headRotation": 2
+      }
+    }
+  ],
+  "camera": {
+    "mode": "manual",
+    "shot": "wide",
+    "timeOfDay": "day",
+    "keyframes": [
+      {
+        "atMs": 0,
+        "x": 0,
+        "y": 0,
+        "zoom": 1,
+        "rotation": 0
+      },
+      {
+        "atMs": 3000,
+        "x": 16,
+        "y": -12,
+        "zoom": 1.09,
+        "rotation": 0
+      },
+      {
+        "atMs": 5500,
+        "x": -12,
+        "y": 0,
+        "zoom": 1.03,
+        "rotation": 0
+      }
+    ]
+  },
+  "direction": {
+    "mood": "calm",
+    "seed": 2800,
+    "strength": 0.48
+  },
+  "lighting": {
+    "intensity": 0.25,
+    "tint": "#D5AE61"
+  },
+  "effects": {
+    "enabled": false,
+    "strength": 0
+  },
+  "transition": {
+    "type": "crossfade",
+    "durationMs": 480
+  },
+  "music": {
+    "mood": "family",
+    "intensity": 0.45,
+    "fadeInMs": 400,
+    "fadeOutMs": 500
+  },
+  "choices": [],
+  "flow": {
+    "conditions": []
+  },
+  "events": []
+}
